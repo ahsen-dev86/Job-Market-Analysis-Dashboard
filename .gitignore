@@ -1,0 +1,16 @@
+# portable JDK (~300 MB) -- download it yourself, see README
+tools/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Spark local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+_tmp_*/
+
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+cluster_id,cluster_label,top_skills,size,avg_salary,distinct_titles,sample_titles
+4,Software Engineer,"Microservices, JavaScript, Git, REST APIs",2082,108871.0,6,Backend Engineer | Full Stack Developer | Principal Engineer | Senior Software Engineer | Software Development Engineer
+7,Data Scientist,"Machine Learning, TensorFlow, R, PyTorch",1531,112256.0,6,Applied Scientist | Data Scientist | Junior Data Scientist | Lead Data Scientist | Machine Learning Scientist
+0,Data Engineer,"ETL, Hadoop, dbt, Kafka",1507,100729.0,6,Analytics Engineer | Big Data Engineer | Data Engineer | Data Platform Engineer | Etl Developer
+2,Data Analyst,"Tableau, DAX, Power BI, Excel",1502,71809.0,6,Business Intelligence Analyst | Data Analyst | Insights Analyst | Junior Data Analyst | Reporting Analyst
+6,DevOps Engineer,"GCP, Ansible, CI/CD, Monitoring",1267,103154.0,6,Cloud Engineer | Devops Engineer | Infrastructure Engineer | Platform Engineer | Senior Devops Engineer
+5,SEO Specialist,"SEO, Email Marketing, Social Media, Content Strategy",1131,63283.0,6,Account Executive | Digital Marketing Specialist | Growth Marketing Manager | Marketing Analyst | Sales Development Rep
+3,Product Manager,"Agile, Wireframing, User Research, Roadmapping",1037,91227.0,6,Associate Product Manager | Product Designer | Product Manager | Senior Product Manager | Ui/ux Designer
+1,Support Specialist,"Troubleshooting, Networking, ITIL, Ticketing Systems",943,57281.0,5,Helpdesk Technician | It Project Coordinator | It Support Specialist | Network Engineer | Systems Administrator

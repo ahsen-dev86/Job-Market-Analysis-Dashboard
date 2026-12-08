@@ -1,0 +1,8 @@
+step,rows
+Raw rows loaded,11990
+After dropping empty/garbage rows,11880
+After removing exact duplicates,11330
+After removing near-duplicate re-posts,11000
+Postings with a parsed salary,9533
+Postings with a parsed date,11000
+Job-skill pairs extracted,49787

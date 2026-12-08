@@ -1,0 +1,161 @@
+city,skill,postings
+Atlanta,SQL,139
+Atlanta,Python,110
+Atlanta,Statistics,56
+Atlanta,Docker,55
+Atlanta,Google Analytics,55
+Atlanta,A/B Testing,52
+Atlanta,Kubernetes,50
+Atlanta,Linux,43
+Atlanta,Wireframing,40
+Atlanta,AWS,40
+Austin,SQL,231
+Austin,Python,201
+Austin,Google Analytics,97
+Austin,Statistics,96
+Austin,Kubernetes,92
+Austin,Docker,91
+Austin,AWS,90
+Austin,A/B Testing,88
+Austin,Linux,85
+Austin,Azure,78
+Bangalore,SQL,232
+Bangalore,Python,183
+Bangalore,Docker,113
+Bangalore,Kubernetes,102
+Bangalore,AWS,77
+Bangalore,Azure,76
+Bangalore,React,75
+Bangalore,JavaScript,73
+Bangalore,Statistics,70
+Bangalore,Google Analytics,67
+Berlin,SQL,161
+Berlin,Python,132
+Berlin,Statistics,81
+Berlin,Kubernetes,81
+Berlin,Google Analytics,69
+Berlin,Azure,61
+Berlin,Docker,60
+Berlin,A/B Testing,57
+Berlin,AWS,54
+Berlin,Machine Learning,51
+Boston,SQL,196
+Boston,Python,172
+Boston,Google Analytics,84
+Boston,Docker,78
+Boston,A/B Testing,76
+Boston,Statistics,74
+Boston,Linux,72
+Boston,Kubernetes,70
+Boston,AWS,63
+Boston,Azure,62
+Chicago,SQL,202
+Chicago,Python,163
+Chicago,Google Analytics,102
+Chicago,Statistics,81
+Chicago,Kubernetes,79
+Chicago,AWS,76
+Chicago,A/B Testing,73
+Chicago,Linux,72
+Chicago,Azure,72
+Chicago,Docker,67
+Denver,SQL,136
+Denver,Python,119
+Denver,Google Analytics,61
+Denver,Kubernetes,54
+Denver,Statistics,51
+Denver,A/B Testing,50
+Denver,Docker,48
+Denver,AWS,45
+Denver,SEO,45
+Denver,Linux,44
+Karachi,SQL,106
+Karachi,Python,86
+Karachi,Linux,62
+Karachi,Docker,58
+Karachi,Kubernetes,49
+Karachi,Microservices,46
+Karachi,REST APIs,46
+Karachi,Azure,40
+Karachi,Troubleshooting,40
+Karachi,AWS,39
+Lahore,SQL,93
+Lahore,Python,84
+Lahore,Docker,51
+Lahore,Kubernetes,45
+Lahore,Statistics,40
+Lahore,REST APIs,39
+Lahore,Java,37
+Lahore,JavaScript,36
+Lahore,Git,35
+Lahore,System Design,34
+London,SQL,193
+London,Python,179
+London,Google Analytics,109
+London,Statistics,106
+London,Power BI,79
+London,Azure,79
+London,AWS,76
+London,DAX,75
+London,Excel,69
+London,Docker,69
+Los Angeles,SQL,185
+Los Angeles,Python,137
+Los Angeles,Google Analytics,87
+Los Angeles,Statistics,81
+Los Angeles,Kubernetes,77
+Los Angeles,Docker,70
+Los Angeles,AWS,63
+Los Angeles,Linux,59
+Los Angeles,A/B Testing,58
+Los Angeles,Azure,54
+New York,SQL,286
+New York,Python,245
+New York,Google Analytics,194
+New York,Statistics,142
+New York,Linux,123
+New York,AWS,106
+New York,Social Media,103
+New York,Data Visualization,103
+New York,Tableau,103
+New York,Docker,102
+Remote,SQL,295
+Remote,Python,236
+Remote,Google Analytics,135
+Remote,Statistics,125
+Remote,Linux,111
+Remote,Kubernetes,111
+Remote,AWS,105
+Remote,Azure,100
+Remote,Docker,97
+Remote,A/B Testing,92
+San Francisco,SQL,334
+San Francisco,Python,228
+San Francisco,A/B Testing,143
+San Francisco,Statistics,128
+San Francisco,Docker,122
+San Francisco,Kubernetes,118
+San Francisco,Git,106
+San Francisco,Java,105
+San Francisco,Node.js,101
+San Francisco,JavaScript,101
+Seattle,SQL,256
+Seattle,Python,194
+Seattle,Kubernetes,141
+Seattle,Docker,130
+Seattle,Linux,94
+Seattle,Azure,93
+Seattle,AWS,89
+Seattle,Google Analytics,87
+Seattle,A/B Testing,85
+Seattle,Java,83
+Toronto,SQL,136
+Toronto,Python,123
+Toronto,Statistics,79
+Toronto,Kubernetes,67
+Toronto,Docker,62
+Toronto,Linux,55
+Toronto,Google Analytics,54
+Toronto,A/B Testing,53
+Toronto,AWS,47
+Toronto,JavaScript,45

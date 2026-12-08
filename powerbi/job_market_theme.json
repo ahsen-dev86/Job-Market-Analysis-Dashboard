@@ -1,0 +1,33 @@
+{
+  "name": "Job Market Analysis",
+  "dataColors": ["#2563EB", "#0EA5A4", "#F59E0B", "#E11D48", "#7C3AED", "#16A34A", "#EA580C", "#64748B", "#0891B2", "#DB2777"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#2563EB",
+  "good": "#16A34A",
+  "neutral": "#F59E0B",
+  "bad": "#E11D48",
+  "maximum": "#1D4ED8",
+  "center": "#93C5FD",
+  "minimum": "#EFF6FF",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#111827" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#111827" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#374151" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1D4ED8" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E7EB" } }, "radius": 8 }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F3F4F6" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
